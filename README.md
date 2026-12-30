@@ -1,98 +1,96 @@
 # SimpleTabs
 
-Contenitori per il desktop con schede. I tuoi file non vengono mai spostati né cancellati:
-un contenitore tiene solo dei collegamenti.
+A light desktop organizer for Windows: tabbed containers with animated RGB borders for your files, apps and websites.
+Your files are never moved: a container only holds shortcuts to them.
 
-**Per usarlo** scarica `SimpleTabs_Setup.exe` dalla pagina **Releases** e aprilo.
+**To use it**, download `SimpleTabs_Setup.exe` from the [latest release](https://github.com/Sam3D2122/SimpleTabs/releases/latest) and open it.
 
-*SimpleTabs is a light Windows desktop organizer: tabbed containers, folder views, auto-fill rules, search from anywhere,
-profiles and animated RGB borders. Available in 7 languages. Download `SimpleTabs_Setup.exe` from Releases.*
+Available in 7 languages: English, Italian, French, Spanish, Russian, Simplified Chinese and Japanese.
 
-## Installare e disinstallare
-Apri **SimpleTabs_Setup.exe**. Chiede dove installare SimpleTabs, **se avviarlo all'accensione del PC** e se creare un'icona sul
-desktop. Non servono Python né i permessi di amministratore. Per Windows 10 e 11 a 64 bit (finora provato su Windows 11).
-- **Aggiornare**: apri il nuovo SimpleTabs_Setup.exe. Chiude SimpleTabs, lo aggiorna e lascia i contenitori come sono.
-- **Disinstallare**: Impostazioni di Windows > App > SimpleTabs. I tuoi file non si toccano; scegli tu se togliere anche i contenitori.
-- L'installer non ha una firma digitale: su un altro PC Windows può mostrare un avviso.
+## Install and uninstall
+Open **SimpleTabs_Setup.exe**. It asks where to install SimpleTabs, **whether to start it when the PC turns on**, and whether to
+create a desktop icon. No Python or administrator rights needed. For 64-bit Windows 10 and 11 (so far tested on Windows 11 only).
+- **Update**: open the new SimpleTabs_Setup.exe. It closes SimpleTabs, updates it and leaves your containers as they are.
+- **Uninstall**: Windows Settings > Apps > SimpleTabs. Your files are not touched; you choose whether to remove your containers too.
+- The installer is not digitally signed, so Windows may show a warning.
 
-Per ricrearlo dopo una modifica al codice: `python crea_autonoma.py`, poi `python crea_installer.py`.
-
-## Contenitori e schede
-| Cosa vuoi fare | Come |
+## Containers and tabs
+| What you want to do | How |
 |---|---|
-| Spostare un contenitore | trascina la barra del titolo; con più schede usa i puntini a sinistra |
-| Ridimensionare | trascina un bordo o un angolo qualsiasi |
-| Unire in schede | trascina un contenitore sulla barra di un altro |
-| Staccare una scheda | trascinala fuori dalla barra |
-| Riordinare le schede | trascinale lungo la barra |
-| Cambiare scheda | click, rotellina sulla barra, Ctrl+Tab |
-| Nuova scheda | + oppure Ctrl+T |
-| Rinominare | doppio click sul nome oppure F2 (Esc annulla) |
-| Arrotolare | freccia a destra nella barra |
-| Non agganciare ai bordi | tieni premuto Maiusc mentre sposti |
+| Move a container | drag its title bar; with several tabs, use the dots on the left |
+| Resize | drag any edge or corner |
+| Merge into tabs | drag a container onto another one's bar |
+| Detach a tab | drag it off the bar |
+| Reorder tabs | drag them along the bar |
+| Switch tab | click, mouse wheel over the bar, or Ctrl+Tab |
+| New tab | + or Ctrl+T |
+| Rename | double-click the name or press F2 (Esc cancels) |
+| Collapse | the arrow on the right of the bar |
+| Don't snap to edges | hold Shift while moving |
 
-## Icone
-| Cosa vuoi fare | Come |
+## Icons
+| What you want to do | How |
 |---|---|
-| Aggiungere | trascina file o cartelle, Ctrl+V, oppure tasto destro > Aggiungi |
-| Creare un collegamento | doppio click su uno spazio vuoto, Ctrl+L, oppure tasto destro > Nuovo collegamento |
-| Aggiungere app installate | tasto destro > Aggiungi app…, oppure App… nella finestra Nuovo collegamento |
-| Cambiare icona | tasto destro sull'icona > Cambia icona…: immagine, icona di un'app, lettere o emoji |
-| Salvare un sito | trascina il link dal browser, oppure copialo e premi Ctrl+V |
-| Rinominare un collegamento creato qui | tasto destro sull'icona > Rinomina collegamento |
-| Riordinare | trascina l'icona: una linea mostra dove finirà |
-| Spostare in un altro contenitore | trascinala lì (Ctrl = copia il collegamento) o tasto destro > Sposta in |
-| Cercare | inizia a scrivere; Invio apre il primo risultato, Esc chiude |
-| Togliere | Canc. I collegamenti creati da SimpleTabs vengono cancellati anche dalla cartella `collegamenti`; i tuoi file no |
-| Annullare | Ctrl+Z |
+| Add | drag in files or folders, press Ctrl+V, or right-click and choose one of the Add options |
+| Create a shortcut | double-click an empty area, press Ctrl+L, or right-click > New shortcut… |
+| Add installed apps | right-click > Add apps…, or App… in the New shortcut window |
+| Change an icon | right-click the icon > Change icon…: an image, an app's icon, letters or emoji |
+| Save a website | drag the link from your browser, or copy it and press Ctrl+V |
+| Rename a shortcut created here | right-click the icon > Rename shortcut… |
+| Reorder | drag the icon: a line shows where it will land |
+| Move to another container | drag it there (Ctrl = copy the shortcut) or right-click > Move to |
+| Search | start typing; Enter opens the first result, Esc closes |
+| Remove | Delete. Shortcuts created by SimpleTabs are also deleted from its `collegamenti` folder; your own files are not |
+| Undo | Ctrl+Z |
 
-## Ricerca ovunque
-Premi **Ctrl+Alt+F** da qualsiasi programma, scrivi qualche lettera e premi Invio. Cerca in tutti i contenitori, anche
-degli altri profili, e ignora gli accenti. Ctrl+Invio mostra il file nella sua cartella, Esc chiude.
-Per cambiare o disattivare la combinazione: menu dell'icona vicino all'orologio > Scorciatoie….
+## Search from anywhere
+Press **Ctrl+Alt+F** in any program, type a few letters and press Enter. It searches every container, including those in other
+profiles, and ignores accents. Ctrl+Enter shows the file in its folder, Esc closes.
+To change or turn off the shortcut: menu of the icon near the clock > Shortcut keys….
 
-## Contenitori che si riempiono da soli
-Tasto destro su un contenitore > **Riempi da solo…**: scegli da dove (Desktop, Download o un'altra cartella) e quali file, per
-tipo o per nome. I file, anche quelli nuovi, compaiono da soli ma **restano dove sono**: sul desktop le loro icone ci sono ancora.
-Uno tolto a mano non torna; uno cancellato sparisce anche dal contenitore. Se due regole vogliono lo stesso file, vince quella per nome.
+## Containers that fill themselves
+Right-click a container > **Fill automatically…**: choose where from (Desktop, Downloads or another folder) and which files, by
+type or by name. Matching files, including new ones, show up on their own but **stay where they are**: their icons are still on the
+desktop. A file you remove by hand does not come back; a deleted file also disappears from the container. If two rules match the
+same file, the one by name wins.
 
-## Nascondere e richiamare i contenitori
-- **Doppio click su un punto vuoto del desktop**: li nasconde, un altro doppio click li rimostra. Si disattiva dal menu
-  dell'icona vicino all'orologio.
-- **Ctrl+Alt+D**: li porta davanti alle altre finestre. Tornano al loro posto con la stessa combinazione, con Esc o usando
-  un'altra finestra. Si cambia da Scorciatoie…, nello stesso menu.
+## Hide and recall containers
+- **Double-click an empty spot on the desktop** to hide them, and again to show them. You can turn this off from the menu of the
+  icon near the clock.
+- **Ctrl+Alt+D** brings them in front of other windows. They go back with the same keys, with Esc, or when you use another
+  window. Change it under Shortcut keys…, in the same menu.
 
-## Contenitori collegati a una cartella
-Tasto destro > **Contenitore da una cartella…**, oppure tasto destro su una cartella > Mostra come contenitore.
-Il contenuto si aggiorna da solo. È in sola lettura: SimpleTabs non sposta, non copia e non cancella i file.
+## Containers linked to a folder
+Right-click > **Container from a folder…**, or right-click a folder > Show as container.
+The contents update by themselves. It is read-only: SimpleTabs does not move, copy or delete the files.
 
-## Profili
-Ogni profilo ha i suoi contenitori (per esempio Lavoro e Gioco). Si creano e si cambiano dalla finestra di gestione, dal menu
-dell'icona vicino all'orologio, oppure con **Ctrl+Alt+F1…F9**. Per spostare un contenitore: tasto destro > Sposta nel profilo.
+## Profiles
+Each profile has its own containers (for example Work and Gaming). Create and switch them from the manager window, from the menu
+of the icon near the clock, or with **Ctrl+Alt+F1…F9**. To move a container: right-click > Move to profile.
 
-## Gestione e aspetto
-- Click sull'icona vicino all'orologio: finestra di gestione. Doppio click: mostra o nasconde tutto.
-- **Aspetto…** (tasto destro su un contenitore): colore, trasparenza da 0 a 1, dimensione icone.
-- **Tema…**: Neon o Classico, colori, bordi RGB, bagliore.
-- **Lingua**: italiano, inglese, francese, spagnolo, russo, cinese semplificato, giapponese. Si sceglie nella finestra
-  di gestione o nel menu dell'icona vicino all'orologio, e cambia subito. Al primo avvio segue la lingua di Windows.
-- I bordi RGB si fermano da soli quando il contenitore è coperto da altre finestre o non tocchi il PC da 3 minuti.
-  Per consumare ancora meno: **Tema…** > togli la spunta a "Bordi RGB in movimento".
-- Se in Windows gli effetti di animazione sono spenti, i bordi RGB restano fermi.
+## Manager and appearance
+- Click the icon near the clock to open the manager window. Double-click it to show or hide everything.
+- **Appearance…** (right-click a container): color, transparency from 0 to 1, icon size.
+- **Theme…**: Neon or Classic, colors, RGB borders, glow.
+- **Language**: choose it in the manager window or from the menu of the icon near the clock; it changes at once. On first run it
+  follows the Windows language.
+- RGB borders pause by themselves when a container is covered by other windows or the PC has been idle for 3 minutes.
+  To use even less power: **Theme…** > untick "Animated RGB borders".
+- If animation effects are turned off in Windows, the RGB borders stay still.
 
-## Salvataggio
-Tutto si salva da solo in `%APPDATA%\SimpleTabs\layout.json` e si ricrea a ogni avvio.
-In `backup` ci sono fino a 15 versioni precedenti (menu dell'icona > Ripristina da backup…).
-I collegamenti creati da SimpleTabs sono file normali nella cartella `collegamenti`; le icone scelte sono copiate in `icone`.
-Gli errori imprevisti finiscono in `simpletabs.log`, nella stessa cartella.
+## Saving
+Everything is saved automatically in `%APPDATA%\SimpleTabs\layout.json` and restored at every start.
+The `backup` folder keeps up to 15 previous versions (icon menu > Restore from backup…).
+Shortcuts created by SimpleTabs are normal files in the `collegamenti` folder; icons you choose are copied to `icone`.
+Unexpected errors are logged in `simpletabs.log`, in the same folder.
 
-## Per chi sviluppa
-- `python test_simpletabs.py` esegue i test su dati temporanei.
-- Dopo una modifica, `python crea_autonoma.py` ricrea la cartella `SimpleTabs`. I dati in `%APPDATA%` non vengono toccati.
-- Le traduzioni sono in `lingue.py`: una riga per testo, una colonna per lingua. I test segnalano quelle mancanti.
-- `python crea_installer.py` crea `SimpleTabs_Setup.exe` con il compilatore C# già presente in Windows.
-- Servono Windows 10 o 11 a 64 bit, Python 3.14 e PySide6 (`pip install pyside6`).
+## For developers
+You need 64-bit Windows 10 or 11, Python 3.14 and PySide6 (`pip install pyside6`). Code comments and script names are in Italian.
+- `python test_simpletabs.py` runs the tests on temporary data.
+- `python crea_autonoma.py` builds the standalone `SimpleTabs` folder. Your data in `%APPDATA%` is not touched.
+- `python crea_installer.py` then builds `SimpleTabs_Setup.exe`, using the C# compiler already included in Windows.
+- Translations are in `lingue.py`: one row per text, one column per language. The tests report missing ones.
 
-## Licenza
-SimpleTabs è software libero con licenza [GPL v3](LICENSE), senza alcuna garanzia. L'installer include Python (licenza PSF) e
-Qt/PySide6 (LGPL v3). Il codice è scritto da zero; alcuni comportamenti si ispirano ad altri programmi che organizzano il desktop.
+## License
+SimpleTabs is free software under the [GPL v3](LICENSE), with no warranty. The installer includes Python (PSF license) and
+Qt/PySide6 (LGPL v3). The code is original; some behaviors are inspired by other desktop organizers.
